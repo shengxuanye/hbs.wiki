@@ -1,4 +1,8 @@
 # How to run the code
+## Branches
+* `master`: basic  
+* `style_color_choice_set`: choiceset with style and color  
+
 ## Folders
 * `clogit`: clogit analysis functions, including 
 * `genChoiceSet`: generate choice set for clogit analysis
